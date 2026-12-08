@@ -1,11 +1,11 @@
 {
-  "name": "Bobby English Lab",
-  "short_name": "Bobby English",
+  "name": "B. English Studio",
+  "short_name": "B. English",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#06152b",
-  "theme_color": "#071a35",
+  "background_color": "#081425",
+  "theme_color": "#0a1830",
   "description": "Học tiếng Anh mỗi ngày cùng Bobby English Lab.",
   "icons": [
     {
