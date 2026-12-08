@@ -1,2 +1,1 @@
-Bobby English Lab 2.0
-Giải nén, upload tất cả file vào repository B.-english hiện có, Commit changes. Mở lại website sau khi GitHub Pages triển khai. Dữ liệu v2 lưu riêng trên thiết bị. Nội dung mẫu A2–C2, không phải khóa CEFR đầy đủ.
+B. English 2.0 — A2/B1/B2/C1. Upload all extracted files to the existing GitHub repository root, commit changes. Open GitHub Pages after deployment. Progress is stored locally per level and day. Starter lessons, not a full CEFR curriculum.
